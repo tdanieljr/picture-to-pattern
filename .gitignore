@@ -1,0 +1,6 @@
+*.png
+*.jpg
+*.html
+*.npz
+!data/colormap.npz
+extract_floss_colors.py
